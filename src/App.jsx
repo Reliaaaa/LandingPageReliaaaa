@@ -18,7 +18,7 @@ const socials = [
 ];
 const concepts = [
   { number: '01', title: 'Godspeed.', href: 'https://www.instagram.com/reel/DYbbe3KvqDi/', image: '/godspeed.png', style: 'orbit' },
-  { number: '02', title: 'Ideas, made tangible.', description: 'A place for a real project, its process, and an honest account of the outcome.', style: 'type' },
+  { number: '02', title: 'Ideas, made tangible.', description: 'A place for a real project, its process, and an honest account of the outcome.', image: '/fintrack.png', style: 'type' },
   { number: '03', title: 'Always in progress.', description: 'A space for an experiment or a personal exploration.', style: 'grid' },
 ];
 
