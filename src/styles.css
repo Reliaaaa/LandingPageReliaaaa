@@ -246,3 +246,8 @@ html.menu-lock,html.menu-lock body{overflow:hidden!important;overscroll-behavior
 .back-to-top{display:inline-flex;align-items:center;gap:6px}
 .back-to-top-arrow{transition:transform .35s cubic-bezier(.34,1.56,.64,1)}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){.back-to-top:hover .back-to-top-arrow,.back-to-top:focus-visible .back-to-top-arrow{transform:translateY(-5px)}}
+
+/* Two project cards share the available width. */
+.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:601px){.project-grid>:first-child{grid-column:auto}}
+@media (max-width:600px){.project-grid{grid-template-columns:1fr}}
